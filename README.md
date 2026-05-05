@@ -1,21 +1,39 @@
-# Team Task Manager
+# Full-Stack Coding Assignment – Team Task Manager
 
-A full-stack collaborative task management web app where teams can create projects, assign tasks, and track progress. Features role‑based access (Admin/Member), inspired by tools like Trello/Asana.
+## Overview
+You are required to design and develop a **Team Task Management Web Application**. This assignment evaluates your full-stack development skills including frontend, backend, database design, authentication, and deployment. The goal is to build a real-world collaborative application where multiple users can manage tasks efficiently.
 
-## Features
+## Problem Statement
+Build a web application where users can create and join projects, assign tasks, and track progress. Each user should have a role (**Admin** or **Member**), and tasks should be manageable within teams. Think of it as a simplified version of tools like Trello or Asana.
 
-- **User Authentication** – Signup/Login with JWT + bcrypt
-- **Project Management** – Create projects, add/remove members (Admin only)
-- **Task Management** – Create, assign, update, delete tasks; priorities & due dates
-- **Kanban Board** – Visual columns: To Do, In Progress, Done
-- **Dashboard** – Total tasks, overdue, breakdown by status
-- **My Tasks** – View only your assigned tasks
-- **Role‑Based Access** – Admin: full control | Member: update own tasks only
+## Functional Requirements
 
-## Tech Stack
+### 1. User Authentication
+- Signup with Name, Email, Password
+- Secure login (JWT or session-based)
 
-| Frontend           | Backend            | Database | Auth        |
-|--------------------|--------------------|----------|-------------|
-| React + Vite + Tailwind | Node.js + Express | MongoDB  | JWT + bcrypt|
+### 2. Project Management
+- Create projects (creator becomes Admin)
+- Admin can add/remove members
+- Members can view assigned projects
 
-## Project Structure
+### 3. Task Management
+- Create tasks (Title, Description, Due Date, Priority)
+- Assign tasks to users
+- Update status (To Do, In Progress, Done)
+
+### 4. Dashboard
+- Total tasks
+- Tasks by status
+- Tasks per user
+- Overdue tasks
+
+### 5. Role-Based Access
+- **Admin**: Manage tasks and users
+- **Member**: View and update assigned tasks only
+
+## Backend & Database Requirements
+- RESTful APIs
+- Database (SQL or NoSQL)
+- Proper relationships (Users, Projects, Tasks)
+- Validations and error handling
